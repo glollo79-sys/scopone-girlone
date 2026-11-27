@@ -6,21 +6,21 @@
       "name": "Set Base — Osteria",
       "enabledByDefault": true,
       "cards": [
-        { "id": "settebello-pataca", "title": "Il Settebello del Pataca", "category": "calcolo", "image": "assets/cards/il-settebello-del-pataca.jpg" },
-        { "id": "primiera-poveri", "title": "La Primiera dei Poveri", "category": "calcolo", "image": "assets/cards/la-primiera-dei-poveri.jpg" },
-        { "id": "conto-salato", "title": "Il Conto Salato", "category": "calcolo", "image": "assets/cards/il-conto-salato.jpg" },
-        { "id": "dieta-carte", "title": "La Dieta delle Carte", "category": "calcolo", "image": "assets/cards/la-dieta-delle-carte.jpg" },
-        { "id": "scopa-aristocratica", "title": "La Scopa Aristocratica", "category": "calcolo", "image": "assets/cards/la-scopa-aristocratica.jpg" },
-        { "id": "tavolo-zoppo", "title": "Il Tavolo Zoppo", "category": "distorsione", "image": "assets/cards/il-tavolo-zoppo.jpg" },
-        { "id": "giro-sangiovese", "title": "Giro di Sangiovese", "category": "distorsione", "image": "assets/cards/giro-di-sangiovese.jpg" },
-        { "id": "la-nebbia", "title": "La Nebbia", "category": "distorsione", "image": "assets/cards/la-nebbia.jpg" },
-        { "id": "apertura-maledetta", "title": "L'Apertura Maledetta", "category": "distorsione", "image": "assets/cards/l-apertura-maledetta.jpg" },
-        { "id": "mancia-barista", "title": "La Mancia al Barista", "category": "distorsione", "image": "assets/cards/la-mancia-al-barista.jpg" },
-        { "id": "la-spia", "title": "La Spia", "category": "osteria", "image": "assets/cards/la-spia.jpg" },
-        { "id": "scambio-sotto-banco", "title": "Scambio Sotto Banco", "category": "osteria", "image": "assets/cards/scambio-sotto-banco.jpg" },
-        { "id": "carte-in-vetrina", "title": "Carte in Vetrina", "category": "osteria", "image": "assets/cards/carte-in-vetrina.jpg" },
-        { "id": "il-tradimento", "title": "Il Tradimento", "category": "osteria", "image": "assets/cards/il-tradimento.jpg" },
-        { "id": "pacco-bomba", "title": "Il Pacco Bomba", "category": "osteria", "image": "assets/cards/il-pacco-bomba.jpg" }
+        { "id": "settebello-pataca", "title": "Il Settebello del Pataca", "category": "calcolo", "image": "assets/cards/il settebello del pataca.jpg" },
+        { "id": "primiera-poveri", "title": "La Primiera dei Poveri", "category": "calcolo", "image": "assets/cards/la primiera dei poveri.jpg" },
+        { "id": "conto-salato", "title": "Il Conto Salato", "category": "calcolo", "image": "assets/cards/il conto salato.jpg" },
+        { "id": "dieta-carte", "title": "La Dieta delle Carte", "category": "calcolo", "image": "assets/cards/la dieta delle carte.jpg" },
+        { "id": "scopa-aristocratica", "title": "La Scopa Aristocratica", "category": "calcolo", "image": "assets/cards/la scopa aristocratica.jpg" },
+        { "id": "tavolo-zoppo", "title": "Il Tavolo Zoppo", "category": "distorsione", "image": "assets/cards/il tavolo zoppo.jpg" },
+        { "id": "giro-sangiovese", "title": "Giro di Sangiovese", "category": "distorsione", "image": "assets/cards/giro di sangiovese.jpg" },
+        { "id": "la-nebbia", "title": "La Nebbia", "category": "distorsione", "image": "assets/cards/la nebbia.jpg" },
+        { "id": "apertura-maledetta", "title": "L'Apertura Maledetta", "category": "distorsione", "image": "assets/cards/l'apertura maledetta.jpg" },
+        { "id": "mancia-barista", "title": "La Mancia al Barista", "category": "distorsione", "image": "assets/cards/la mancia al barista.jpg" },
+        { "id": "la-spia", "title": "La Spia", "category": "osteria", "image": "assets/cards/la spia.jpg" },
+        { "id": "scambio-sotto-banco", "title": "Scambio Sotto Banco", "category": "osteria", "image": "assets/cards/scambio sotto banco.jpg" },
+        { "id": "carte-in-vetrina", "title": "Carte in Vetrina", "category": "osteria", "image": "assets/cards/carte in vetrina.jpg" },
+        { "id": "il-tradimento", "title": "Il Tradimento", "category": "osteria", "image": "assets/cards/il tradimento.jpg" },
+        { "id": "pacco-bomba", "title": "Il Pacco Bomba", "category": "osteria", "image": "assets/cards/il pacco bomba.jpg" }
       ]
     }
   ],
@@ -29,4 +29,5 @@
     "distorsione": { "label": "Distorsione", "color": "#8c1d24" },
     "osteria": { "label": "Osteria", "color": "#c98a1c" }
   }
+}
 }
