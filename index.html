@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1115" />
+  <meta name="description" content="Scopone Girlone — Mazzo virtuale offline di Carte Evento per lo Scopone tradizionale." />
+  <title>Scopone Girlone</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/icons/icon.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- HEADER COMPATTO -->
+    <header class="top-bar">
+      <div class="brand-area">
+        <h1 class="brand-title">SCOPONE GIRLONE</h1>
+        <span id="deckCounter" class="deck-badge" aria-live="polite">Rimaste: —</span>
+      </div>
+      <nav class="top-actions" aria-label="Strumenti di gioco">
+        <button id="btnHistory" class="icon-btn" type="button" aria-label="Storico carte uscite" title="Storico serata">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </button>
+        <button id="btnCustom" class="icon-btn" type="button" aria-label="Partita personalizzata" title="Filtra mazzi e categorie">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+        </button>
+        <button id="btnRules" class="icon-btn" type="button" aria-label="Regolamento rapido" title="Regolamento">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        </button>
+      </nav>
+    </header>
+
+    <!-- PALCO CENTRALE -->
+    <main class="table-stage">
+      <div id="deckZone" class="deck-zone">
+        <!-- Strati visivi del mazzo coperto -->
+        <div id="stackLayer3" class="stack-layer stack-3" aria-hidden="true"></div>
+        <div id="stackLayer2" class="stack-layer stack-2" aria-hidden="true"></div>
+
+        <!-- Carta attiva con Flip 3D -->
+        <div id="cardContainer" class="card-3d-wrapper" role="button" tabindex="0" aria-label="Tocca per pescare una carta">
+          <div id="cardInner" class="card-3d-inner">
+            <div class="card-face card-back">
+              <img id="imgCardBack" src="" alt="Dorso Scopone Girlone" draggable="false" />
+            </div>
+            <div class="card-face card-front">
+              <img id="imgCardFront" src="" alt="Carta Evento pescata" draggable="false" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Stato mazzo esaurito -->
+        <div id="emptyState" class="empty-state hidden">
+          <p class="empty-title">Mazzo esaurito!</p>
+          <p class="empty-sub">Tutte le carte selezionate sono state giocate.</p>
+        </div>
+      </div>
+
+      <p id="stageHint" class="stage-hint">Tocca il mazzo per girare la Carta Evento</p>
+    </main>
+
+    <!-- BARRA COMANDI INFERIORE -->
+    <footer class="bottom-bar">
+      <button id="btnUndo" class="secondary-btn" type="button" disabled aria-label="Annulla ultima azione">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>
+        <span>Annulla</span>
+      </button>
+
+      <button id="btnPrimary" class="primary-btn" type="button">
+        Pesca Carta
+      </button>
+
+      <button id="btnShuffle" class="secondary-btn" type="button" aria-label="Rimescola il mazzo">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+        <span>Mischia</span>
+      </button>
+    </footer>
+  </div>
+
+  <!-- MODALE: STORICO SERATA -->
+  <div id="modalHistory" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="titleHistory">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2 id="titleHistory">Storico Serata</h2>
+        <button class="close-btn" data-close="modalHistory" aria-label="Chiudi">×</button>
+      </div>
+      <div id="historyList" class="modal-body history-list"></div>
+    </div>
+  </div>
+
+  <!-- MODALE: ANTEPRIMA CARTA SINGOLA (dallo storico) -->
+  <div id="modalPreview" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Anteprima carta">
+    <div class="preview-wrapper">
+      <button class="close-btn preview-close" data-close="modalPreview" aria-label="Chiudi anteprima">×</button>
+      <img id="previewImage" src="" alt="Anteprima carta" />
+    </div>
+  </div>
+
+  <!-- MODALE: PARTITA PERSONALIZZATA -->
+  <div id="modalCustom" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="titleCustom">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2 id="titleCustom">Partita Personalizzata</h2>
+        <button class="close-btn" data-close="modalCustom" aria-label="Chiudi">×</button>
+      </div>
+      <div class="modal-body">
+        <section class="filter-group">
+          <h3>Mazzi inclusi</h3>
+          <div id="deckCheckboxes" class="checkbox-list"></div>
+        </section>
+        <section class="filter-group">
+          <h3>Categorie attive</h3>
+          <div id="categoryToggles" class="pill-list"></div>
+        </section>
+      </div>
+      <div class="modal-footer">
+        <span id="customCount" class="custom-count">Carte selezionate: 0</span>
+        <button id="btnApplyCustom" class="primary-btn small" type="button">Applica e Rimescola</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE: REGOLAMENTO RAPIDO (?) -->
+  <div id="modalRules" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="titleRules">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2 id="titleRules">Regolamento Rapido</h2>
+        <button class="close-btn" data-close="modalRules" aria-label="Chiudi">×</button>
+      </div>
+      <div class="modal-body rules-content">
+        <p><strong>Scopone Girlone</strong> è un mazzo esterno di Carte Evento da affiancare al vostro mazzo regionale italiano da 40 carte.</p>
+        <ol>
+          <li>Distribuite normalmente <strong>10 carte a testa</strong> (giro in senso antiorario).</li>
+          <li>Prima di iniziare la smazzata, girate <strong>1 sola Carta Evento</strong> al centro del tavolo.</li>
+          <li>Giocate la mano applicando la regola speciale della carta scoperta.</li>
+          <li>A fine mano, premete <em>Scarta e Prossima Mano</em> e pescate una nuova carta.</li>
+        </ol>
+        <h3>Le 3 Categorie del Set Base</h3>
+        <ul class="cat-legend">
+          <li><span class="dot dot-calcolo"></span><strong>Calcolo (Verde):</strong> modifica il conteggio dei punti finali.</li>
+          <li><span class="dot dot-distorsione"></span><strong>Distorsione (Rosso):</strong> altera le regole durante la smazzata.</li>
+          <li><span class="dot dot-osteria"></span><strong>Osteria (Giallo):</strong> azioni e colpi bassi prima della prima carta.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
