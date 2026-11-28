@@ -20,7 +20,7 @@
         { "id": "scambio-sotto-banco", "title": "Scambio Sotto Banco", "category": "osteria", "image": "assets/cards/scambio sotto banco.jpg" },
         { "id": "carte-in-vetrina", "title": "Carte in Vetrina", "category": "osteria", "image": "assets/cards/carte in vetrina.jpg" },
         { "id": "il-tradimento", "title": "Il Tradimento", "category": "osteria", "image": "assets/cards/il tradimento.jpg" },
-        { "id": "pacco-bomba", "title": "Il Pacco Bomba", "category": "osteria", "image": "assets/cards/il pacco bomba.jpg" }
+        { "id": "pacco-bomba", "title": "Il Pacco Bomba", "category": "osteria", "image": "assets/cards/il pacco bomba.jpg" },
       ]
     }
   ],
