@@ -6,7 +6,7 @@
       "name": "Set Base — Osteria",
       "enabledByDefault": true,
       "cards": [
-        { "id": "settebello-pataca", "title": "Il Settebello del Pataca", "category": "calcolo", "image": "assets/cards/il settebello del pataca.jpg" },
+        { "id": "settebello-pataca", "title": "Il Settebello del Pataca", "category": "calcolo", "image": "assets/cards/il settebello del patacca.jpg" },
         { "id": "primiera-poveri", "title": "La Primiera dei Poveri", "category": "calcolo", "image": "assets/cards/la primiera dei poveri.jpg" },
         { "id": "conto-salato", "title": "Il Conto Salato", "category": "calcolo", "image": "assets/cards/il conto salato.jpg" },
         { "id": "dieta-carte", "title": "La Dieta delle Carte", "category": "calcolo", "image": "assets/cards/la dieta delle carte.jpg" },
