@@ -9,7 +9,7 @@
         { "id": "settebello-pataca", "title": "Il Settebello del Pataca", "category": "calcolo", "image": "assets/cards/il settebello del pataca.jpg" },
         { "id": "primiera-poveri", "title": "La Primiera dei Poveri", "category": "calcolo", "image": "assets/cards/la primiera dei poveri.jpg" },
         { "id": "conto-salato", "title": "Il Conto Salato", "category": "calcolo", "image": "assets/cards/il conto salato.jpg" },
-        { "id": "dieta-carte", "title": "La Dieta delle Carte", "category": "calcolo", "image": "assets/cards/la dieta dekke carte.jpg" },
+        { "id": "dieta-carte", "title": "La Dieta delle Carte", "category": "calcolo", "image": "assets/cards/la dieta delle carte.jpg" },
         { "id": "scopa-aristocratica", "title": "La Scopa Aristocratica", "category": "calcolo", "image": "assets/cards/la scopa aristocratica.jpg" },
         { "id": "tavolo-zoppo", "title": "Il Tavolo Zoppo", "category": "distorsione", "image": "assets/cards/il tavolo zoppo.jpg" },
         { "id": "giro-sangiovese", "title": "Giro di Sangiovese", "category": "distorsione", "image": "assets/cards/giro di sangiovese.jpg" },
@@ -20,7 +20,7 @@
         { "id": "scambio-sotto-banco", "title": "Scambio Sotto Banco", "category": "osteria", "image": "assets/cards/scambio sotto banco.jpg" },
         { "id": "carte-in-vetrina", "title": "Carte in Vetrina", "category": "osteria", "image": "assets/cards/carte in vetrina.jpg" },
         { "id": "il-tradimento", "title": "Il Tradimento", "category": "osteria", "image": "assets/cards/il tradimento.jpg" },
-        { "id": "pacco-bomba", "title": "Il Pacco Bomba", "category": "osteria", "image": "assets/cards/il pacco bomba.jpg" },
+        { "id": "pacco-bomba", "title": "Il Pacco Bomba", "category": "osteria", "image": "assets/cards/il pacco bomba.jpg" }
       ]
     }
   ],
