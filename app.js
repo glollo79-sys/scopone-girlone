@@ -1,5 +1,5 @@
 (() => {
-  const STORAGE_KEY = 'scopone_girlone_state_v1';
+  const STORAGE_KEY = 'scopone_girlone_state_v2';
   const SHUFFLE_DURATION_MS = 450;
 
   let catalog = null;
