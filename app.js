@@ -1,8 +1,10 @@
 (() => {
   const STORAGE_KEY = 'scopone_girlone_state_v1';
+  const SHUFFLE_DURATION_MS = 450;
 
   let catalog = null;
   let isAnimating = false;
+  let shuffleTimer = null;
 
   let state = {
     selectedDecks: [],
@@ -90,6 +92,29 @@
     if (state.historyStack.length > 30) state.historyStack.shift();
   }
 
+  function stopShuffleAnimation() {
+    if (shuffleTimer) {
+      clearTimeout(shuffleTimer);
+      shuffleTimer = null;
+    }
+    el.deckZone.classList.remove('shuffling');
+  }
+
+  function triggerShuffleAnimation() {
+    if (state.remaining.length === 0) return;
+    el.cardWrapper.classList.remove('is-flipped', 'discarding');
+    el.deckZone.classList.remove('shuffling');
+    // Forza reflow per riavviare l'animazione anche su click ripetuti
+    void el.deckZone.offsetWidth;
+    el.deckZone.classList.add('shuffling');
+
+    if (shuffleTimer) clearTimeout(shuffleTimer);
+    shuffleTimer = setTimeout(() => {
+      el.deckZone.classList.remove('shuffling');
+      shuffleTimer = null;
+    }, SHUFFLE_DURATION_MS);
+  }
+
   function startNewDeck(animate = true) {
     const pool = getFilteredCards(state.selectedDecks, state.selectedCategories);
     state.remaining = shuffleArray(pool);
@@ -98,22 +123,17 @@
     state.historyStack = [];
     saveState();
 
+    render();
     if (animate) {
-      isAnimating = true;
-      el.cardWrapper.classList.remove('is-flipped', 'discarding');
-      el.deckZone.classList.add('shuffling');
-      render();
-      setTimeout(() => {
-        el.deckZone.classList.remove('shuffling');
-        isAnimating = false;
-      }, 680);
+      triggerShuffleAnimation();
     } else {
-      render();
+      stopShuffleAnimation();
     }
   }
 
   function drawCard() {
     if (isAnimating || state.currentCard || state.remaining.length === 0) return;
+    stopShuffleAnimation();
     pushUndoSnapshot();
     const next = state.remaining.pop();
     state.currentCard = next;
@@ -128,6 +148,7 @@
 
   function discardCurrentCard() {
     if (isAnimating || !state.currentCard) return;
+    stopShuffleAnimation();
     pushUndoSnapshot();
     isAnimating = true;
     el.cardWrapper.classList.add('discarding');
@@ -146,6 +167,7 @@
 
   function undoLastAction() {
     if (isAnimating || state.historyStack.length === 0) return;
+    stopShuffleAnimation();
     const prev = state.historyStack.pop();
     state.remaining = prev.remaining;
     state.currentCard = prev.currentCard;
@@ -352,9 +374,12 @@
       if (!restored) {
         state.selectedDecks = catalog.decks.filter(d => d.enabledByDefault).map(d => d.id);
         state.selectedCategories = Object.keys(catalog.categories);
-        startNewDeck(false);
+        startNewDeck(true);
       } else {
         render();
+        if (!state.currentCard && state.remaining.length > 0) {
+          triggerShuffleAnimation();
+        }
       }
 
       bindEvents();
