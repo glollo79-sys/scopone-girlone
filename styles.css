@@ -35,7 +35,7 @@ html, body {
   height: 100dvh;
   max-width: 540px;
   margin: 0 auto;
-  padding: env(safe-area-inset-top) 14px env(safe-area-inset-bottom);
+  padding: env(safe-area-inset-top) 12px env(safe-area-inset-bottom);
 }
 
 /* HEADER */
@@ -43,7 +43,7 @@ html, body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 2px 8px;
+  padding: 8px 2px 4px;
   gap: 8px;
   flex-shrink: 0;
 }
@@ -51,7 +51,7 @@ html, body {
 .brand-area {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 2px;
 }
 
 .brand-title {
@@ -74,8 +74,8 @@ html, body {
 }
 
 .icon-btn {
-  width: 44px;
-  height: 44px;
+  width: 42px;
+  height: 42px;
   border-radius: 12px;
   border: 1px solid var(--border);
   background: var(--surface);
@@ -99,13 +99,13 @@ html, body {
   align-items: center;
   justify-content: center;
   min-height: 0;
-  padding: 6px 0;
+  padding: 4px 0;
 }
 
 .deck-zone {
   position: relative;
-  height: min(64dvh, 520px);
-  max-width: 90vw;
+  height: min(71dvh, 620px);
+  max-width: 92vw;
   aspect-ratio: 2 / 3;
   display: flex;
   align-items: center;
@@ -233,8 +233,8 @@ html, body {
 }
 
 .stage-hint {
-  margin: 14px 0 0;
-  font-size: 0.85rem;
+  margin: 10px 0 0;
+  font-size: 0.84rem;
   color: var(--text-muted);
   text-align: center;
   min-height: 1.2em;
@@ -273,12 +273,12 @@ html, body {
   display: grid;
   grid-template-columns: auto 1fr auto;
   gap: 10px;
-  padding: 10px 0 14px;
+  padding: 6px 0 10px;
   flex-shrink: 0;
 }
 
 .primary-btn {
-  min-height: 54px;
+  min-height: 52px;
   padding: 0 20px;
   border: none;
   border-radius: var(--radius-ui);
@@ -305,7 +305,7 @@ html, body {
 }
 
 .secondary-btn {
-  min-height: 54px;
+  min-height: 52px;
   padding: 0 14px;
   border-radius: var(--radius-ui);
   border: 1px solid var(--border);
@@ -450,130 +450,4 @@ html, body {
 }
 
 /* ANTEPRIMA FULLSCREEN */
-.preview-wrapper {
-  position: relative;
-  max-width: 92vw;
-  max-height: 86dvh;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.preview-wrapper img {
-  max-width: 100%;
-  max-height: 84dvh;
-  border-radius: var(--radius-card);
-  object-fit: contain;
-  box-shadow: var(--shadow-card);
-}
-
-.preview-close {
-  position: absolute;
-  top: -14px;
-  right: -10px;
-  z-index: 2;
-}
-
-/* FILTRI PERSONALIZZATI */
-.filter-group {
-  margin-bottom: 18px;
-}
-
-.filter-group h3 {
-  margin: 0 0 10px;
-  font-size: 0.88rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-muted);
-}
-
-.checkbox-list {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.deck-option {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 12px 14px;
-  border-radius: 12px;
-  background: var(--surface-elevated);
-  border: 1px solid var(--border);
-  cursor: pointer;
-}
-
-.deck-option input {
-  width: 20px;
-  height: 20px;
-  accent-color: var(--accent);
-}
-
-.pill-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.cat-pill {
-  padding: 9px 14px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--surface-elevated);
-  color: var(--text-muted);
-  font-weight: 700;
-  font-size: 0.88rem;
-  cursor: pointer;
-}
-
-.cat-pill.active {
-  color: #fff;
-  border-color: transparent;
-}
-
-.custom-count {
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--text-muted);
-}
-
-/* REGOLAMENTO */
-.rules-content p, .rules-content li {
-  font-size: 0.94rem;
-  line-height: 1.5;
-  color: #d1d5db;
-}
-
-.rules-content ol {
-  padding-left: 20px;
-}
-
-.cat-legend {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.dot {
-  display: inline-block;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  margin-right: 8px;
-}
-
-.dot-calcolo { background: #1f6f43; }
-.dot-distorsione { background: #8c1d24; }
-.dot-osteria { background: #c98a1c; }
-
-/* ACCESSIBILITÀ: REDUCED MOTION */
-@media (prefers-reduced-motion: reduce) {
-  .card-3d-inner, .card-3d-wrapper, .stack-layer {
-    transition: none !important;
-    animation: none !important;
-  }
-}
+.
