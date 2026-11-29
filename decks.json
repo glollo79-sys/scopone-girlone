@@ -34,12 +34,25 @@
         { "id": "parente-invadente", "title": "Il Parente Invadente", "category": "natale", "image": "assets/cards/il parente invadente.jpg" },
         { "id": "stella-cometa", "title": "La Stella Cometa", "category": "natale", "image": "assets/cards/la stella cometa.jpg" }
       ]
+    },
+    {
+      "id": "circo",
+      "name": "Speciale Circo",
+      "enabledByDefault": false,
+      "cards": [
+        { "id": "imbonitore", "title": "L'Imbonitore", "category": "circo", "image": "assets/cards/l'imbonitore.jpg" },
+        { "id": "funambolo", "title": "Il Funambolo", "category": "circo", "image": "assets/cards/il funambolo.jpg" },
+        { "id": "salto-trapezio", "title": "Il Salto al Trapezio", "category": "circo", "image": "assets/cards/il salto al trapezio.jpg" },
+        { "id": "trasformista", "title": "Il Trasformista", "category": "circo", "image": "assets/cards/il trasformista.jpg" },
+        { "id": "uomo-forzuto", "title": "L'Uomo Forzuto", "category": "circo", "image": "assets/cards/l'uomo forzuto.jpg" }
+      ]
     }
   ],
   "categories": {
     "calcolo": { "label": "Calcolo", "color": "#1f6f43" },
     "distorsione": { "label": "Distorsione", "color": "#8c1d24" },
     "osteria": { "label": "Osteria", "color": "#c98a1c" },
-    "natale": { "label": "Natale", "color": "#9e1b24" }
+    "natale": { "label": "Natale", "color": "#9e1b24" },
+    "circo": { "label": "Circo", "color": "#4a2c6d" }
   }
 }
