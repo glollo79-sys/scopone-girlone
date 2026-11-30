@@ -29,7 +29,7 @@
       "enabledByDefault": false,
       "cards": [
         { "id": "brindisi-mezzanotte", "title": "Il Brindisi di Mezzanotte", "category": "natale", "image": "assets/cards/il brindisi di mezzanotte.jpg" },
-        { "id": "ambo-terno-quaterna", "title": "Ambo, Terno e Quaterna", "category": "natale", "image": "assets/cards/ambo terno e quaterna.jpg" },
+        { "id": "ambo-terno-quaterna", "title": "Ambo, Terno e Quaterna", "category": "natale", "image": "assets/cards/ambo, terno e quaterna.jpg" },
         { "id": "carbone-befana", "title": "Il Carbone della Befana", "category": "natale", "image": "assets/cards/il carbone della befana.jpg" },
         { "id": "parente-invadente", "title": "Il Parente Invadente", "category": "natale", "image": "assets/cards/il parente invadente.jpg" },
         { "id": "stella-cometa", "title": "La Stella Cometa", "category": "natale", "image": "assets/cards/la stella cometa.jpg" }
