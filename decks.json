@@ -40,7 +40,7 @@
       "name": "Speciale Circo",
       "enabledByDefault": false,
       "cards": [
-        { "id": "imbonitore", "title": "L'Imbonitore", "category": "circo", "image": "assets/cards/l'imbonitore.jpg" },
+        { "id": "imbonitore", "title": "L'Imbonitore", "category": "circo", "image": "assets/cards/il domatore di leoni.jpg" },
         { "id": "funambolo", "title": "Il Funambolo", "category": "circo", "image": "assets/cards/il funambolo.jpg" },
         { "id": "salto-trapezio", "title": "Il Salto al Trapezio", "category": "circo", "image": "assets/cards/il salto al trapezio.jpg" },
         { "id": "trasformista", "title": "Il Trasformista", "category": "circo", "image": "assets/cards/il trasformista.jpg" },
