@@ -1,4 +1,4 @@
-const CACHE_NAME = 'scopone-girlone-v10';
+const CACHE_NAME = 'scopone-girlone-v11';
 const APP_SHELL = [
   './',
   './index.html',
