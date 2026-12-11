@@ -52,13 +52,13 @@
       "name": "Amici Girloni — Special Edition",
       "enabledByDefault": false,
       "cards": [
-        { "id": "cagnacci", "title": "Cagnacci", "category": "amici-girloni", "image": "assets/cards/cagnacci.jpg" },
-        { "id": "gaio", "title": "Gaio", "category": "amici-girloni", "image": "assets/cards/gaio.jpg" },
-        { "id": "lollo", "title": "Lollo", "category": "amici-girloni", "image": "assets/cards/lollo.jpg" },
-        { "id": "luca", "title": "Luca", "category": "amici-girloni", "image": "assets/cards/luca.jpg" },
-        { "id": "maurino", "title": "Maurino", "category": "amici-girloni", "image": "assets/cards/maurino.jpg" },
-        { "id": "secco", "title": "Secco", "category": "amici-girloni", "image": "assets/cards/secco.jpg" },
-        { "id": "sergio", "title": "Sergio", "category": "amici-girloni", "image": "assets/cards/sergio.jpg" }
+        { "id": "cagnacci", "title": "Cagnacci", "category": "amici-girloni", "image": "assets/cards/cagnacci.jpeg" },
+        { "id": "gaio", "title": "Gaio", "category": "amici-girloni", "image": "assets/cards/gaio.jpeg" },
+        { "id": "lollo", "title": "Lollo", "category": "amici-girloni", "image": "assets/cards/lollo.jpeg" },
+        { "id": "luca", "title": "Luca", "category": "amici-girloni", "image": "assets/cards/luca.jpeg" },
+        { "id": "maurino", "title": "Maurino", "category": "amici-girloni", "image": "assets/cards/maurino.jpeg" },
+        { "id": "secco", "title": "Secco", "category": "amici-girloni", "image": "assets/cards/secco.jpeg" },
+        { "id": "sergio", "title": "Sergio", "category": "amici-girloni", "image": "assets/cards/sergio.jpeg" }
       ]
     }
   ],
