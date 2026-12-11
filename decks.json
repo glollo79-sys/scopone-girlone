@@ -29,7 +29,7 @@
       "enabledByDefault": false,
       "cards": [
         { "id": "brindisi-mezzanotte", "title": "Il Brindisi di Mezzanotte", "category": "natale", "image": "assets/cards/il brindisi di mezzanotte.jpg" },
-        { "id": "ambo-terno-quaterna", "title": "Ambo, Terno e Quaterna", "category": "natale", "image": "assets/cards/ambo, terno e quaterna.jpg" },
+        { "id": "ambo-terno-quaterna", "title": "Ambo, Terno e Quaterna", "category": "natale", "image": "assets/cards/ambo terno e quaterna.jpg" },
         { "id": "carbone-befana", "title": "Il Carbone della Befana", "category": "natale", "image": "assets/cards/il carbone della befana.jpg" },
         { "id": "parente-invadente", "title": "Il Parente Invadente", "category": "natale", "image": "assets/cards/il parente invadente.jpg" },
         { "id": "stella-cometa", "title": "La Stella Cometa", "category": "natale", "image": "assets/cards/la stella cometa.jpg" }
@@ -46,6 +46,20 @@
         { "id": "trasformista", "title": "Il Trasformista", "category": "circo", "image": "assets/cards/il trasformista.jpg" },
         { "id": "uomo-forzuto", "title": "L'Uomo Forzuto", "category": "circo", "image": "assets/cards/l'uomo forzuto.jpg" }
       ]
+    },
+    {
+      "id": "amici-girloni",
+      "name": "Amici Girloni — Special Edition",
+      "enabledByDefault": false,
+      "cards": [
+        { "id": "cagnacci", "title": "Cagnacci", "category": "amici-girloni", "image": "assets/cards/cagnacci.jpg" },
+        { "id": "gaio", "title": "Gaio", "category": "amici-girloni", "image": "assets/cards/gaio.jpg" },
+        { "id": "lollo", "title": "Lollo", "category": "amici-girloni", "image": "assets/cards/lollo.jpg" },
+        { "id": "luca", "title": "Luca", "category": "amici-girloni", "image": "assets/cards/luca.jpg" },
+        { "id": "maurino", "title": "Maurino", "category": "amici-girloni", "image": "assets/cards/maurino.jpg" },
+        { "id": "secco", "title": "Secco", "category": "amici-girloni", "image": "assets/cards/secco.jpg" },
+        { "id": "sergio", "title": "Sergio", "category": "amici-girloni", "image": "assets/cards/sergio.jpg" }
+      ]
     }
   ],
   "categories": {
@@ -53,6 +67,7 @@
     "distorsione": { "label": "Distorsione", "color": "#8c1d24" },
     "osteria": { "label": "Osteria", "color": "#c98a1c" },
     "natale": { "label": "Natale", "color": "#9e1b24" },
-    "circo": { "label": "Circo", "color": "#4a2c6d" }
+    "circo": { "label": "Circo", "color": "#4a2c6d" },
+    "amici-girloni": { "label": "Amici Girloni", "color": "#6a1b9a" }
   }
 }
